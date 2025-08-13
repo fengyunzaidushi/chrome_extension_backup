@@ -1,0 +1,87 @@
+Chrome 扩展简要清单
+==========================================
+扫描时间: 2025-08-13 11:21:39
+==========================================
+
+扩展列表 (ID | 名称 | 版本):
+agionbommeaifngbhincahgmoflcikhm | 批量图片下载器 - Imageye | 5.9.4
+aihcmggmpmhkokbmbnimbkmaoldapjda | anime.gf | Character Importer | 0.0.4
+aikkeehnlfpamidigaffhfmgbkdeheil | AI Code Finder, Alerts, Ask Questions about Papers: CatalyzeX | 0.0.0.122
+akahnknmcbmgodngfjcflnaljdbhnlfo | 侧边栏垂直标签页 | 1.0.7
+akdgnmcogleenhbclghghlkkdndkjdjc | SEOquake | 3.13.3
+akodljjoaekbfjacabnihcbcbioidnfg | Bili Insight，洞察B站视频内容插件 | 0.3.2
+bciglihaegkdhoogebcdblfhppoilclp | 哔哔君 - bilibili哔哩哔哩字幕列表 | 1.14.1
+bhghoamapcdpbohphigoooaddinpkbai | 身份验证器 | 8.0.1-install
+bjifbockcjbcfgbkmleodgdoiglcnenj | Open Multiple URLs | 1.5
+bkhaagjahfmjljalopjnoealnfndnagc | Octotree - GitHub code tree | 8.1.3-install
+blipmdconlkpinefehnmjammfjpmpbjk | Lighthouse | 100.0.0.4
+bpoadfkcbjbfhfodiogcnhhhpibjhbnh | 沉浸式翻译 - 网页翻译插件 | PDF翻译 | 免费 | 1.20.3
+cfhdojbkjhnklbpkdaibdccddilifddb | __MSG_name_releasebuild__ | 4.24.1
+chgehghmhgihgmpmdjpolhkcnhkokdfp | HTML to React & Figma by Magic Patterns | 0.0.24
+chphlpgkkbolifaimnlloiipkdnihall | OneTab | 1.86
+ckgeaghalgglnfmdfjbajmlckkkicdfm | Domain Age Checker Google SERP - Semantic Pen | 2.2
+cmedhionkhpnakcndndgjdbohmhepckk | __MSG_extension_name__ | 7.0.5
+cmfgomdhmknhbgbdnagkijkdaifnecma | SeekAll | 1.6.3
+cneomjecgakdfoeehmmmoiklncdiodmh | XPath 测试器 | 2.0.0
+cnidodnbcjondpfpoapckiajkhnhelej | Starizon AI - AI Agent and Assistant for Efficient Browsing & Automation | 2.3.3
+cppjkneekbjaeellbfkmgnhonkkjfpdn | Clear Cache | 2.2.5.2
+dbjibobgilijgolhjdcbdebjhejelffo | 豆包，浏览器 AI 助手 | 1.28.0
+dhdgffkkebhmkfjojejmpbldmpobfkfo | 篡改猴 | 5.3.3
+difoiogjjojoaoomphldepapgpbgkhkb | Sider: ChatGPT 侧边栏 + GPT-4o, Claude 3.5, DeepSeek & AI工具 | 5.16.0
+digccgpnikdmemkegfhkbpojkgepnmjj | 抖音视频下载助手(支持4K) | 1.02
+dihloblpkeiddiaojbagoecedbfpifdj | Export Chrome History | 1.0.2.0
+djimlibchepimambphhbhhjegmanioch | TrendsBar - Google Trends Assistant | 0.5.0
+dmkihaeijfdbjjbjmhoghghckmbfjhgm | LexiTrend | 1.0.5
+eahjlihgcopjpngnogijleocdjegledp | GitHub Repository Explorer | 1.0.0
+eemjhliengnnmjmbdjagekdddmkhanna | ima知识库 | 1.0.11
+ehlgpljoffpijelfiegjpkfanlfhgeae | Tailscan | 2.3.1
+ejcfepkfckglbgocfkanmcdngdijcgld | ChatGPT search | 1.11
+engkodpnlgpofcgnangphacahcdoipap | B站小助手 Bilibili 分析历史记录 屏蔽视频  | 0.6.0
+falglioamaogaliloglbhkannkjlpjil | Tabs Fast Easy | 2.2.0
+fiaeclpicddpifeflpmlgmbjgaedladf | YouTube Caption | 3.0.6
+fmhjloodnnppohffjjpjghekafcjdgml | 小宇宙播客下载工具——免费播客下载工具 | 1.0.1
+fmkadmapgofadopljbjfkapdkoienihi | React Developer Tools | 6.1.5
+ggaabchcecdbomdcnbahdfddfikjmphe | __MSG_extension_name__ | 3.3.2
+gjoijpfmdhbjkkgnmahganhoinjjpohk | Screenshot YouTube | 3.0.0
+gneedaehihepidbpdenhmlmgpdaiaepo | nTab | 1.3.10
+goopbgbhhhionbpfdkkblnbeopfmlihm | Cool Papers Redirector | 0.2.1
+gppongmhjkpfnbhagpmjfkannfbllamg | Wappalyzer - Technology profiler | 6.10.85
+hbapdpeemoojbophdfndmlgdhppljgmp | Keywords Everywhere - Keyword Tool | 11.41
+hgmoccdbjhknikckedaaebbpdeebhiei | Ahrefs SEO Toolbar: On-Page and SERP Tools | 3.1.74
+hhfkpjffbhledfpkhhcoidplcebgdgbk | AITDK SEO Extension - 流量/关键词/Whois/SEO分析器 | 2.4.2
+hinkdfeimgkdgkildfkbmegapmiieffg | 网站抓取器 | 1.0.1
+hofgfmmdolnmimplihglefekekfcfijf | 影刀RPA | 3.1.0.0
+ibefaeehajgcpooopoegkifhgecigeeg | 壹伴 · 小插件 | 11.6.2
+iehlcipkgekkhacmmkidnhmklhmgceie | Infinity URL Scout | 1.0
+ifegknpoffmhhjnlifkcjmngmjidjkph | X视频下载器－一键批量推特视频下载 | 1.0.2
+ijejnggjjphlenbhmjhhgcdpehhacaal | 截图和屏幕录制工具 | 4.3.1
+iphcomljdfghbkdcfndaijbokpgddeno | Cookie Editor | 2.2.0.0
+jfedfbgedapdagkghmgibemcoggfppbb | 猫抓 | 2.6.3-install
+jkcpodicdboheakkkoblnflccfihcblb | Flowith Web Clipper | 0.4.0
+kbbdabhdfibnancpjfhlkhafgdilcnji | Screenity - 屏幕录像和标注工具 | 3.1.13
+kkfcegbpfecalaelbedojgohcmjdcdbh | AI Auto Fill | 2.2.0
+lcnpnocmfipdpebafcabbdjpanllbpbp | MiniFox Share Card - 生成更好的分享卡片 | 0.9.8
+lhgkegeccnckoiliokondpaaalbhafoa | IP Address and Domain Information | 4.0.6.6
+mciiogijehkdemklbdcbfkefimifhecn | Chrono下载管理器 | 0.13.8
+mmeijimgabbpbgpdklnllpncmdofkcpn | Screencastify - Screen Video Recorder | 4.20.13.5508
+nmmhkkegccagdldgiimedpiccmgmieda | __MSG_APP_NAME__ | 1.0.0.6
+nonmafimegllfoonjgplbabhmgfanaka | Ghelper | 2.8.18
+oefooeopdahbeimdgamlblnpegijmdem | __MSG_app_name__ | 1.2.8
+ofaokhiedipichpaobibbnahnkdoiiah | Instant Data Scraper | 1.2.1
+ofpnmcalabcbjgholdjcjblkibolbppb | Monica: ChatGPT AI助手 | DeepSeek, GPT-4o, Claude 3.5, o1 及更多模型 | 7.9.7
+oglffgiaiekgeicdgkdlnlkhliajdlja | YouTube中文配音 – AI字幕翻译与配音 | Translate & Dub | 3.0.4
+oifijhaokejakekmnjmphonojcfkpbbh | Open Multiple URLs | 1.7.5
+okfkdaglfjjjfefdcppliegebpoegaii | Scribe: AI Documentation, SOPs & Screenshots | 2.47.2
+okpadhgilncoodafepkdmlneojcehclf | DivMagic - 复制样式 | 2.1.22
+olnlijgcdflbdkcmhomlnldhcobopeeh | Web2Markdown - Markdown Web Clipper | 1.6.0
+omkdkhiolmoenpgjfemapeeiamfhnbkc | Split midjourney Images | 1.2
+oncciefipdiikcdklcdngfjdfkbgkodp | Game Site Monitor | 1.5.2
+paejlgehibgcbdjijjbnhegeocmnlcpk | 配色 | 1.1.1
+pamdgobbggbpfpnadidipelihgkafiid | b站视频下载助手 - 下载bilibili视频 | 1.0.16
+pdeldjlcnhallaapdggcmhpailpnnkmg | __MSG_extension_name__ | 5.6.0
+pnmchffiealhkdloeffcdnbgdnedheme | __MSG_extension_name__ | 1.8.5
+
+统计信息:
+----------------------------------------
+总扩展数: 76
+扫描时间: 2025-08-13 11:22:17

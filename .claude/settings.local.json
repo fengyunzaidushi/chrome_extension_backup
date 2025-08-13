@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(sed:*)",
+      "Bash(./fixed_chrome_extension_list.sh:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
